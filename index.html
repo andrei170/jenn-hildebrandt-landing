@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jenn Hildebrandt — Confidence Babe Academy</title>
+<meta name="description" content="High-ticket sales coaching for women. 23 years corporate sales. $48M sold. Learn the skill that replaces manifestation with real revenue.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#120a10;--bg-2:#1a0f16;--surface:#241620;--line:rgba(212,135,168,.18);
+--text:#faf2f6;--muted:#b89caa;--accent:#d487a8;--accent-2:#e8a5c2;--glow:#f4c8da;
+--warm:#c9973a;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(circle,rgba(212,135,168,.018) 1px,transparent 1px);background-size:28px 28px;pointer-events:none;z-index:0}
+body::after{content:'';position:fixed;top:-30%;left:-10%;width:70%;height:80%;background:radial-gradient(circle,rgba(212,135,168,.06) 0%,transparent 60%);pointer-events:none;z-index:0}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+nav{padding:28px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(18,10,16,.94);backdrop-filter:blur(14px);z-index:100}
+.nav-inner{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.02em}
+.logo span{color:var(--accent-2)}
+.nav-cta{padding:10px 22px;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:#120a10;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px}
+section{padding:100px 0;position:relative}
+.eyebrow{display:inline-block;padding:6px 14px;background:rgba(212,135,168,.08);border:1px solid rgba(212,135,168,.3);border-radius:20px;font-size:12px;font-weight:600;color:var(--accent-2);letter-spacing:.15em;text-transform:uppercase;margin-bottom:24px}
+h1{font-size:clamp(42px,6vw,74px);font-weight:800;line-height:1.05;letter-spacing:-.03em;margin-bottom:24px}
+h1 em{font-style:normal;background:linear-gradient(135deg,var(--accent) 0%,var(--glow) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h2{font-size:clamp(32px,4vw,48px);font-weight:700;line-height:1.15;letter-spacing:-.02em;margin-bottom:20px}
+h3{font-size:22px;font-weight:600;margin-bottom:14px}
+p{color:var(--muted);font-size:17px;max-width:680px}
+.hero{padding-top:80px;text-align:center}
+.hero p{font-size:20px;margin:0 auto 40px;max-width:720px}
+.cta-primary{display:inline-block;padding:18px 38px;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:#120a10;text-decoration:none;border-radius:12px;font-weight:700;font-size:16px;box-shadow:0 10px 40px rgba(212,135,168,.3);transition:.2s}
+.cta-primary:hover{transform:translateY(-2px)}
+.cred-banner{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;padding:12px 24px;background:rgba(212,135,168,.08);border:1px solid rgba(212,135,168,.3);border-radius:999px;font-size:13px;color:var(--accent-2);font-weight:600;margin-bottom:24px;letter-spacing:.05em}
+.cred-banner span{opacity:.4}
+.vsl-box{max-width:900px;margin:60px auto;aspect-ratio:16/9;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:16px;display:flex;align-items:center;justify-content:center;position:relative}
+.vsl-box::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at center,rgba(212,135,168,.08) 0%,transparent 60%)}
+.play-btn{width:88px;height:88px;border-radius:50%;background:rgba(212,135,168,.15);border:2px solid var(--accent);display:flex;align-items:center;justify-content:center;z-index:1}
+.play-btn svg{width:32px;height:32px;fill:var(--accent-2);margin-left:4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin:80px 0 0;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat-num{font-size:40px;font-weight:800;background:linear-gradient(135deg,var(--accent) 0%,var(--glow) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.03em}
+.stat-label{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-top:6px}
+.problem-grid,.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:50px}
+.card{padding:36px;background:linear-gradient(180deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:16px;transition:.3s}
+.card:hover{border-color:rgba(212,135,168,.4);transform:translateY(-4px)}
+.card-num{font-size:14px;color:var(--accent-2);font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px}
+.card h3{color:var(--text)}
+.card p{font-size:15px}
+.divider{height:1px;background:linear-gradient(90deg,transparent 0%,var(--line) 50%,transparent 100%)}
+.lead-capture{background:linear-gradient(135deg,rgba(212,135,168,.08) 0%,rgba(232,165,194,.03) 100%);border:1px solid rgba(212,135,168,.2);border-radius:24px;padding:70px 60px;text-align:center;margin:80px 0}
+.lead-capture h2{max-width:640px;margin:0 auto 20px}
+.form-row{display:flex;gap:12px;max-width:520px;margin:36px auto 0}
+.form-row input{flex:1;padding:18px 22px;background:var(--bg);border:1px solid var(--line);border-radius:12px;color:var(--text);font-size:15px;font-family:inherit}
+.form-row input:focus{outline:none;border-color:var(--accent)}
+.form-row button{padding:18px 32px;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:#120a10;border:none;border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.offer-box{background:linear-gradient(135deg,#1a0f16 0%,#2a1824 100%);border:1px solid rgba(212,135,168,.25);border-radius:24px;padding:60px;margin-top:40px}
+.offer-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.offer-price{font-size:46px;font-weight:800;background:linear-gradient(135deg,var(--accent) 0%,var(--glow) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.03em;line-height:1.1}
+.offer-price small{font-size:16px;color:var(--muted);font-weight:500;-webkit-text-fill-color:var(--muted);display:block;margin-top:8px}
+.feature-list{list-style:none;margin-top:24px}
+.feature-list li{padding:12px 0;color:var(--text);display:flex;align-items:flex-start;gap:12px;font-size:15px}
+.feature-list li::before{content:'\2713';color:var(--accent-2);font-weight:700;flex-shrink:0}
+.bio{display:grid;grid-template-columns:1fr 1.5fr;gap:60px;align-items:center}
+.bio-img{aspect-ratio:4/5;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:20px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+.faq-item{border-bottom:1px solid var(--line);padding:24px 0;cursor:pointer}
+.faq-q{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:18px;color:var(--text)}
+.faq-plus{width:24px;height:24px;position:relative;flex-shrink:0}
+.faq-plus::before,.faq-plus::after{content:'';position:absolute;background:var(--accent-2);top:50%;left:50%;transition:.3s}
+.faq-plus::before{width:14px;height:2px;transform:translate(-50%,-50%)}
+.faq-plus::after{width:2px;height:14px;transform:translate(-50%,-50%)}
+.faq-item.open .faq-plus::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.faq-a{max-height:0;overflow:hidden;transition:.3s}
+.faq-item.open .faq-a{max-height:320px;padding-top:14px}
+.footer{padding:60px 0;border-top:1px solid var(--line);text-align:center}
+.footer p{margin:0 auto;font-size:14px}
+@media(max-width:768px){
+.problem-grid,.pillar-grid,.stats{grid-template-columns:1fr}
+.offer-grid,.bio{grid-template-columns:1fr}
+.lead-capture,.offer-box{padding:40px 24px}
+.form-row{flex-direction:column}
+section{padding:70px 0}
+.stats{gap:20px}
+}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}
+.reveal.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+<nav>
+<div class="container nav-inner">
+<div class="logo">CONFIDENCE <span>BABE</span> ACADEMY</div>
+<a href="#apply" class="nav-cta">Apply Now</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="cred-banner reveal">ADP <span>/</span> LIVINGSOCIAL <span>/</span> ASCENTIS <span>/</span> 23 YEARS B2B SALES</div>
+<h1 class="reveal">High-Ticket Sales Coaching For Women Who Want <em>Skill, Not Manifestation</em></h1>
+<p class="reveal">23 years closing deals at Fortune companies before I built this practice. I teach women the actual skill that closes deals. Scripts, objection handling, pipeline structure, pricing confidence. Not vibes.</p>
+<div class="vsl-box reveal">
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<a href="#apply" class="cta-primary reveal">Get The Free Blueprint</a>
+<div class="stats reveal">
+<div><div class="stat-num">23yr</div><div class="stat-label">Corporate Sales</div></div>
+<div><div class="stat-num">$48M</div><div class="stat-label">Sold in 2025</div></div>
+<div><div class="stat-num">63K</div><div class="stat-label">Community</div></div>
+<div><div class="stat-num">7-Fig</div><div class="stat-label">Coaching Business</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE PROBLEM</div>
+<h2 class="reveal">Why Most Female Coaching Programs<br>Leave You Stuck At $3K Months</h2>
+<p class="reveal" style="font-size:18px">Three patterns across thousands of women who invest $5K-$10K in coaching and do not close more deals after completing the program.</p>
+<div class="problem-grid">
+<div class="card reveal"><div class="card-num">PATTERN 01</div><h3>80% Mindset, 20% Sales</h3><p>You end the program aligned, affirmed, and journaled. You still cannot close a discovery call. Because nobody taught you how.</p></div>
+<div class="card reveal"><div class="card-num">PATTERN 02</div><h3>No Real Sales Training</h3><p>No scripts. No objection-handling library. No pipeline tracking. You are supposed to "figure out your own style." That is not training.</p></div>
+<div class="card reveal"><div class="card-num">PATTERN 03</div><h3>No Delivery Structure</h3><p>You finally close a client and then burn out trying to deliver. The program never taught you how to serve clients at scale without losing your calendar.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE METHOD</div>
+<h2 class="reveal">The Confidence Babe Framework:<br>Confidence. Conversations. Conversions.</h2>
+<div class="pillar-grid">
+<div class="card reveal"><div class="card-num">PHASE 1: FOUNDATIONS</div><h3>Positioning, Pricing, Offer</h3><p>Get the offer structure right so your sales conversations are qualifying, not convincing. This is where most women get stuck and stay stuck.</p></div>
+<div class="card reveal"><div class="card-num">PHASE 2: SALES MASTERY</div><h3>Scripts, Objections, Pipeline</h3><p>Corporate-grade sales training translated into high-ticket coaching. Scripts that are yours, objection handling you can run on any call, pipeline tracking that shows you the math.</p></div>
+<div class="card reveal"><div class="card-num">PHASE 3: SCALE</div><h3>Delivery, Team, Systems</h3><p>Past $10K months, structure your delivery so you do not collapse under client load. SOPs, team hires, cohort design. The part most programs skip entirely.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="lead-capture reveal">
+<div class="eyebrow">FREE BLUEPRINT</div>
+<h2>The 6+7 Figure Passive Blueprint</h2>
+<p style="margin:0 auto">The structural map behind scaling a high-ticket coaching practice from W-2 to soft-life income. Free. Built from 23 years of actual B2B sales experience.</p>
+<form class="form-row" onsubmit="event.preventDefault();alert('Check your inbox. Blueprint is on its way.')">
+<input type="email" placeholder="Enter your email" required>
+<button type="submit">Send It</button>
+</form>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section id="apply">
+<div class="container">
+<div class="eyebrow reveal">THE PROGRAM</div>
+<h2 class="reveal">Confidence Babe Academy</h2>
+<div class="offer-box reveal">
+<div class="offer-grid">
+<div>
+<div class="offer-price">Application Based<small>Payment plans available. Small cohort. Personally delivered.</small></div>
+<p style="margin-top:16px">Three paths inside CBA. Foundations for women structuring their first high-ticket offer. Sales Mastery for women with an offer who are not converting. Coaching Track for women past $10K months ready to scale beyond founder-dependent delivery. Pricing discussed on your application call.</p>
+<ul class="feature-list">
+<li>Confident Selling Framework: DMs and calls, no scripts, no pressure</li>
+<li>Offer structuring: package your expertise at $3K-$10K+</li>
+<li>Objection handling library built from 23 years of closing</li>
+<li>Pipeline tracking and pricing psychology</li>
+<li>Live weekly coaching calls</li>
+<li>Private community of women with real professional backgrounds</li>
+<li>Direct access to Jenn for coaching and feedback</li>
+<li>Delivery structure training (the part most programs skip)</li>
+</ul>
+</div>
+<div>
+<div style="background:rgba(212,135,168,.08);border:1px solid rgba(212,135,168,.2);border-radius:16px;padding:32px;text-align:center">
+<div class="eyebrow">STUDENT RESULT</div>
+<h3 style="margin-bottom:12px">Rachel. Health Coach.<br>$800/mo to $18K/mo in 5 Months.</h3>
+<p style="margin:0 auto 24px">4,200 followers. Zero ads. Restructured her offer from $97 sessions to a $3,500 program. Learned confident DM selling. Results not typical for every student.</p>
+<a href="#" class="cta-primary" style="width:100%">Apply Now</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="bio">
+<div class="bio-img reveal">[Jenn's photo]</div>
+<div class="reveal">
+<div class="eyebrow">ABOUT JENN</div>
+<h2>23 Years In Corporate Sales.<br>Portland. Built CBA From The Resume Up.</h2>
+<p style="font-size:17px;margin-top:20px">Jenn Hildebrandt spent 23 years at the top of B2B corporate sales. ADP. LivingSocial. Ascentis. Funnel Pop Media. Real quotas, real sales floors, real P&Ls. She left corporate to build Confidence Babe Academy and teach women the exact sales skill she used inside those companies, translated into high-ticket coaching.</p>
+<p style="margin-top:16px">$48 million in reported sales in 2025. 63K community on Instagram. Based in Portland, Oregon. CBA runs on the Soft Life Income principle: high revenue grounded in sales infrastructure, not manifestation aesthetics.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container" style="max-width:820px">
+<div class="eyebrow reveal">FAQ</div>
+<h2 class="reveal">Common Questions</h2>
+<div style="margin-top:40px">
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Is this another manifestation program?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>No. Mindset matters but it is not the skill. CBA teaches sales mechanics: scripts, objection handling, pipeline tracking, pricing psychology. The practical skills that close deals when the vision board is not in the room.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Do I need to quit my W-2 first?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>No. Many students build the practice on weekends and evenings while still employed. Transition when the replacement income is stable. Rushing the exit is a common and expensive mistake.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>How much does the program cost?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Application-based. Payment plans are available. Pricing is discussed on your application call so the right tier matches your stage, goals, and budget.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Is this only for corporate women?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>It works best for women with 5+ years of professional experience because the sales skills transfer from corporate to coaching. Women outside that profile sometimes succeed, but the curriculum was designed around the corporate-to-coach translation.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>What is the $48M figure?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>That is the reported total sales volume across Jenn's personal practice and her students' combined results in 2025. Individual student outcomes vary significantly and are not typical.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="text-align:center">
+<div class="container">
+<h2 class="reveal">Ready To Build Real Sales Skill?</h2>
+<p class="reveal" style="margin:20px auto 40px">Start with the free blueprint. Decide after if the Academy is right for you.</p>
+<a href="#apply" class="cta-primary reveal">Get The Blueprint</a>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<p>&copy; 2026 Confidence Babe Academy. Portland, Oregon.</p>
+</div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+</script>
+</body>
+</html>
